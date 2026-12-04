@@ -168,7 +168,7 @@
   function validLocalPhoto(value) {
     const raw=String(value||'').trim().replaceAll('\\','/');
     if(/^https?:\/\//i.test(raw))return safeLink(raw);
-    if(/^assets\/images\/[a-zA-Z0-9_./ -]+\.(?:png|jpg|jpeg|webp|gif)$/i.test(raw)&&!raw.includes('..'))return encodeURI(raw);
+    if(/^assets\/images\/[a-zA-Z0-9_./ -]+\.(?:png|jpg|jpeg|webp|gif)(?:\?v=[a-f0-9]{12})?$/i.test(raw)&&!raw.includes('..'))return encodeURI(raw);
     return '';
   }
   function renderAboutTeam(rows, members=[]) {
