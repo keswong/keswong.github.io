@@ -363,3 +363,19 @@ grey, gray { color: #808080; }
 .skill-board .skill-detail p br + br + .excel-inline-link { display:inline-block; margin-top:12px; }
 .skill-board .skill-detail .skill-status { margin-top:12px; line-height:1.35; }
 .skill-board .skill-detail .skill-status[hidden] { display:none; }
+
+/* Compact shared footer on mobile only. */
+@media (max-width: 700px) {
+  .site-footer .footer-bottom.footer-minimal.footer-enquiries {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 6px;
+    min-height: 0;
+  }
+  .site-footer .footer-enquiries .footer-copyright,
+  .site-footer .footer-enquiries .footer-contact {
+    margin: 0;
+    line-height: 1.4;
+  }
+}

@@ -123,3 +123,9 @@
   .page-home .hero-actions .button:hover, .page-home .band-cta .button:hover,
   .page-home .hero-actions .button:focus-visible, .page-home .band-cta .button:focus-visible { transform: none; }
 }
+
+/* Mobile: reserve clear space between the CTA and framework diagram. */
+@media (max-width: 850px) {
+  .page-home .hero-grid { row-gap: 32px; }
+  .page-home .triangle-art.stakeholder-art { margin-block: 0; }
+}
