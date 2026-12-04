@@ -1,0 +1,131 @@
+/* AI4CoDev Team — UI/UX refinements. Loaded after style.css and motion.css.
+   Keeps the existing identity (deep navy-teal, warm ivory, soft gold, Georgia headlines)
+   but tidies readability, spacing and the Projects layout. */
+
+:root {
+  --hdr-offset: 87px;                 /* sticky offset below the header (set to 0 when it hides) */
+  --ink: #1c3140;
+  --muted: #55687a;                   /* AA contrast on ivory and white */
+  --line: #dbdfe6;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Typography & readability ---------- */
+body { font-family: var(--sans); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+.hero h1, .page-hero h1 { letter-spacing: -.022em; line-height: 1.08; }
+.section h2 { letter-spacing: -.02em; }
+.primary-nav { font-size: 13.5px; }
+.feature-card p, .content-card p { font-size: 15px; line-height: 1.65; color: var(--muted); }
+.card-link, .arrow-link, .button, .text-link { font-size: 13.5px; }
+.hero-bottom .container { font-size: 11px; }
+.sheet-meta { color: #476076; }
+.section { padding: 76px 0; }
+.section-intro { padding-block: 88px; }
+
+/* ---------- Wider canvas where the content needs it ---------- */
+.container-wide { width: min(1320px, calc(100% - 48px)); }
+
+/* ---------- Projects: choose on the left, explore on the right ---------- */
+.section-projects { padding-top: 48px; }
+.projects-layout {
+  display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+  gap: 36px; align-items: start;
+}
+.projects-picker {
+  position: sticky; top: calc(var(--hdr-offset) + 8px);
+  transition: top .35s cubic-bezier(.2, .8, .2, 1);
+  max-height: calc(100vh - var(--hdr-offset) - 24px); overflow-y: auto;
+  padding: 2px 6px 2px 2px; margin: -2px -6px -2px -2px;   /* room for focus rings / shadows */
+  scrollbar-width: thin;
+}
+.picker-title { font-size: 26px !important; margin: 0 0 18px !important; max-width: none !important; }
+.project-list { display: flex; flex-direction: column; gap: 12px; }
+
+.project-list .content-card.project-colour-card {
+  min-height: 0; padding: 18px 20px 16px; cursor: pointer; text-align: left;
+  border: 1px solid var(--line); border-left: 6px solid var(--project-accent, #164080);
+  border-top-width: 1px;
+  background: #fff; box-shadow: none;
+  transition: background-color .25s ease, box-shadow .25s ease, transform .25s ease, border-color .25s ease;
+}
+.project-list .content-card h3 { font-size: 18px; line-height: 1.3; margin: 0 0 6px; }
+.project-list .content-card p { font-size: 14px; margin: 0 0 10px; }
+.project-list .content-card:hover { background: var(--project-tint, #eef2f7); transform: translateX(3px); }
+.project-list .content-card.is-active {
+  background: linear-gradient(135deg, var(--project-tint, #eef2f7), #fff 85%);
+  border-color: var(--project-accent, #164080);
+  box-shadow: 0 10px 28px rgba(23, 59, 82, .12);
+  transform: translateX(6px);
+}
+.project-list .project-open {
+  display: inline-block; margin: 0; padding: 0; background: none; border-radius: 0;
+  color: var(--project-accent, #164080); font-size: 13px; font-weight: 700;
+}
+.project-list .project-open::after { content: " →"; transition: margin .2s; }
+.project-list .content-card:hover .project-open::after,
+.project-list .content-card.is-active .project-open::after { margin-left: 4px; }
+.project-list .content-card.is-active .project-open { visibility: hidden; }
+.project-list .content-card.is-active::before {
+  content: "Viewing"; position: absolute; right: 16px; bottom: 14px;
+  font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--project-accent, #164080);
+}
+.project-list .content-card:focus-visible { outline: 3px solid var(--project-accent, #164080); outline-offset: 2px; }
+
+.project-viewer { min-width: 0; scroll-margin-top: calc(var(--hdr-offset) + 12px); }
+.project-viewer .project-map-root {
+  max-width: none; margin: 0; padding: 28px 30px 32px; min-height: 420px;
+  background: var(--map-tint, #eef2f7);
+  border: 1px solid color-mix(in srgb, var(--map-accent, #164080) 35%, #fff);
+  border-radius: 16px;
+}
+.project-viewer .map-title { font-size: clamp(26px, 3vw, 38px); line-height: 1.15; margin: 8px 0 10px; }
+.project-viewer .map-section { animation: map-in .45s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes map-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* The selected-feature panel stays in view while you read the tree */
+.project-viewer .skill-board { grid-template-columns: minmax(0, 1.3fr) minmax(260px, .9fr); }
+.project-viewer .skill-detail {
+  position: sticky; top: calc(var(--hdr-offset) + 16px);
+  transition: top .35s cubic-bezier(.2, .8, .2, 1);
+}
+.project-viewer .skill-node { width: min(100%, 420px); }
+.project-viewer .skill-detail h3 { font-size: 22px; margin: 6px 0 10px; color: #173561; }
+.project-viewer .skill-detail p { font-size: 15px; }
+
+/* ---------- Tablet & mobile: picker becomes a sticky swipe row ---------- */
+@media (max-width: 850px) { :root { --hdr-offset: 77px; } }
+@media (max-width: 960px) {
+  .projects-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .projects-picker {
+    top: var(--hdr-offset); z-index: 8; max-height: none; overflow: visible;
+    background: #fffdf9; margin: 0 -18px; padding: 10px 18px 12px; border-bottom: 1px solid var(--line);
+  }
+  .picker-title { font-size: 20px !important; margin-bottom: 10px !important; }
+  .project-list { flex-direction: row; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; padding: 2px 2px 6px; }
+  .project-list .content-card.project-colour-card { flex: 0 0 min(78%, 280px); scroll-snap-align: start; padding: 12px 14px; }
+  .project-list .content-card h3 { font-size: 15px; margin: 0; }
+  .project-list .content-card p, .project-list .project-open { display: none; }
+  .project-list .content-card:hover, .project-list .content-card.is-active { transform: none; }
+  .project-list .content-card.is-active::before { display: none; }
+  .project-viewer .project-map-root { padding: 20px 16px 24px; }
+  .project-viewer .skill-board { grid-template-columns: 1fr; }
+  .project-viewer .skill-detail { position: sticky; top: calc(var(--hdr-offset) + 92px); order: -1; z-index: 3; max-height: 34vh; overflow-y: auto; padding: 16px 18px; min-height: 0; box-shadow: 0 8px 20px rgba(23,59,82,.12); }
+}
+
+/* ---------- Page heroes slightly more compact ---------- */
+.page-hero { padding: 60px 0 66px; }
+@media (max-width: 560px) { .page-hero { padding: 46px 0 52px; } .section { padding: 56px 0; } }
+
+/* ---------- Mobile header fix: the menu button was being pushed off-screen ---------- */
+@media (max-width: 850px) {
+  .header-inner { gap: 12px; }
+  .brand { flex-shrink: 1; min-width: 0; }
+  .brand-name { min-width: 0; }
+  .site-header .brand-name strong { font-size: 14px; line-height: 1.2; white-space: normal; }
+  .nav-toggle { flex-shrink: 0; margin-right: -8px; }
+}
+@media (max-width: 420px) {
+  .brand-mark, .brand-footer .brand-mark { width: 72px; min-width: 72px; flex-basis: 72px; height: 48px; min-height: 48px; font-size: 11px; }
+  .site-header .brand-name strong { font-size: 13px; }
+}

@@ -1,0 +1,20 @@
+.publication-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.publication-toolbar label{font-weight:600;font-size:14px;color:var(--ink)}
+.publication-toolbar select{font:inherit;font-size:14px;min-width:0;max-width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:5px;background:var(--paper);color:var(--ink);flex:0 1 440px}
+.publication-count{margin-left:auto;color:var(--muted);font-size:13px}
+.publication-year{font-size:25px;margin:24px 0 0;color:var(--nie-blue)}
+.publication-entry{padding:14px 0 16px;border-bottom:1px solid var(--line)}
+.publication-title{font-family:Georgia,serif;font-size:clamp(18px,2vw,21px);line-height:1.35;color:var(--nie-blue);margin:0 0 5px;font-weight:600}
+.publication-entry p{font-size:14px;line-height:1.5;margin:2px 0;color:var(--muted)}
+.publication-venue{font-style:italic}
+.publication-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px}
+.publication-tags{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.publication-tag{font:inherit;font-size:12px;line-height:1.4;text-align:left;color:var(--ink);background:var(--tag-tint);border:1px solid color-mix(in srgb,var(--tag-accent) 45%,transparent);border-radius:4px;padding:4px 8px;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
+.publication-tag::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--tag-accent);margin-right:6px}
+.publication-tag:hover,.publication-tag[aria-pressed=true]{border-color:var(--tag-accent);text-decoration:underline}
+[data-theme=dark] .publication-tag{background:color-mix(in srgb,var(--tag-accent) 22%,#192538);border-color:color-mix(in srgb,var(--tag-accent) 65%,white)}
+[data-theme=dark] .publication-tag::before{background:color-mix(in srgb,var(--tag-accent) 55%,white)}
+.publication-footer .card-link{position:static;inset:auto;margin:0 0 0 auto;font-size:13px;color:var(--nie-blue);flex:0 0 auto;white-space:nowrap}
+.publication-footer .card-link:hover{color:var(--nie-red)}
+.publication-toolbar select:focus-visible,.publication-tag:focus-visible{outline:2px solid var(--nie-blue);outline-offset:3px}
+@media(max-width:650px){.publication-toolbar select{flex:1 1 100%;width:100%}.publication-count{margin-left:0}.publication-footer{align-items:flex-start}}

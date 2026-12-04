@@ -1,0 +1,327 @@
+/* Theme controls and dark palette; light mode preserves the existing design. */
+[hidden]{display:none!important}
+.theme-toggle{flex:0 0 38px;width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--nie-blue);cursor:pointer;padding:8px}
+.theme-toggle svg{width:20px;height:20px}.theme-toggle .theme-sun{display:none}.theme-toggle:hover{border-color:#164080}.theme-toggle:focus-visible{outline:2px solid #164080;outline-offset:3px}
+.header-inner{gap:clamp(10px,1.5vw,22px)}
+@media(max-width:850px){.theme-toggle{order:1}.nav-toggle{order:2}.header-inner{gap:10px}.brand{margin-right:auto}}
+@media(min-width:851px) and (max-width:1150px){.primary-nav{gap:9px;font-size:12px}.brand-name strong{font-size:13px}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#101827;--soft:#152033;--ink:#e8edf5;--muted:#b2bed0;--line:#35445b;--nie-blue:#a9c5ef;--nie-blue-dark:#0c1422;--nie-red:#ff9ba6}
+[data-theme=dark] body,[data-theme=dark] .site-header,[data-theme=dark] .home-band,[data-theme=dark] .projects-picker{background:#101827;color:var(--ink)}
+[data-theme=dark] .primary-nav{color:var(--ink)}
+[data-theme=dark] .theme-toggle .theme-moon{display:none}[data-theme=dark] .theme-toggle .theme-sun{display:block;color:#f3c75a}
+[data-theme=dark] .hero,[data-theme=dark] .page-hero{background:linear-gradient(130deg,#122744,#152b4d 75%,#18325a)}
+[data-theme=dark] .button-light{background:#e8edf5;color:#173561}
+[data-theme=dark] .section-tint,[data-theme=dark] .news-strip{background:#152033}
+[data-theme=dark] .content-card,[data-theme=dark] .feature-card,[data-theme=dark] .director-profile,[data-theme=dark] .researcher-card,[data-theme=dark] .director-dialog,[data-theme=dark] .project-detail-panel,[data-theme=dark] .map-section,[data-theme=dark] .skill-detail{background:#192538;border-color:var(--line);color:var(--ink);box-shadow:none}
+[data-theme=dark] #research-areas .content-card{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 20%,#192538),#192538 70%);border-color:var(--line)}
+[data-theme=dark] #research-areas .content-card:nth-child(3n+1){--accent:#779cd4}[data-theme=dark] #research-areas .content-card:nth-child(3n+2){--accent:#f3c75a}[data-theme=dark] #research-areas .content-card:nth-child(3n+3){--accent:#a6bfe9}
+[data-theme=dark] #research-areas .page-lead,[data-theme=dark] #research-areas .content-card p,[data-theme=dark] .large-copy,[data-theme=dark] .sheet-meta,[data-theme=dark] .director-caption>span:nth-child(2),[data-theme=dark] .director-dialog-header p,[data-theme=dark] .researcher-card-role,[data-theme=dark] .researcher-empty,[data-theme=dark] .map-intro,[data-theme=dark] .map-section-head p,[data-theme=dark] .map-empty{color:var(--muted)}
+[data-theme=dark] .director-caption strong,[data-theme=dark] .researcher-invitation h3,[data-theme=dark] .map-title,[data-theme=dark] .project-viewer .skill-detail h3{color:var(--nie-blue)}
+[data-theme=dark] .researcher-enquire-link,[data-theme=dark] .director-dialog-links a,[data-theme=dark] .director-profile-hint,[data-theme=dark] .researcher-card-hint,[data-theme=dark] .director-dialog-eyebrow,[data-theme=dark] .director-dialog-close{color:#83a5d8}
+[data-theme=dark] .project-iframe-body,[data-theme=dark] .project-viewer .project-map-root{background:#152033;color:var(--ink);border-color:var(--line)}
+[data-theme=dark] .project-list .content-card.project-colour-card,[data-theme=dark] .project-list .content-card.is-active,[data-theme=dark] #project-map-root .skill-node,[data-theme=dark] #project-map-root .skill-detail{background:#192538;color:var(--ink)}
+[data-theme=dark] #project-map-root .skill-node.is-active,[data-theme=dark] .project-list .content-card.is-active{background:#293a53}
+[data-theme=dark] .project-list .project-open,[data-theme=dark] .project-list .content-card.is-active::before,[data-theme=dark] #project-map-root .skill-stage,[data-theme=dark] #project-map-root .map-count,[data-theme=dark] .map-eyebrow{color:#83a5d8}
+[data-theme=dark] .skill-detail p,[data-theme=dark] .skill-node p{color:var(--muted)}
+[data-theme=dark] stakeholder{color:#91b3e5}[data-theme=dark] gold{color:#f5cf55}
+@media(max-width:850px){[data-theme=dark] .primary-nav{background:#101827}}
+
+/* Project maps: override ID-specific light-mode gradients and preserve project accents. */
+[data-theme=dark] #project-map-root {
+  --map-dark-accent: color-mix(in srgb, var(--map-accent, #164080) 55%, #ffffff);
+  --map-dark-board: color-mix(in srgb, var(--map-accent, #164080) 12%, #101827);
+  --map-dark-panel: color-mix(in srgb, var(--map-accent, #164080) 9%, #192538);
+}
+[data-theme=dark] #project-map-root .map-section {background:var(--map-dark-panel);border-color:var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .skill-board {background:var(--map-dark-board);}
+[data-theme=dark] #project-map-root .map-section-head {border-color:var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .map-title,[data-theme=dark] #project-map-root .map-section-head h2,[data-theme=dark] #project-map-root .skill-detail h3 {color:#e8edf5;}
+[data-theme=dark] #project-map-root .map-count,[data-theme=dark] #project-map-root .map-eyebrow,[data-theme=dark] #project-map-root .skill-stage {color:var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .skill-node {background:#192538;border-color:var(--map-dark-accent);box-shadow:none;}
+[data-theme=dark] #project-map-root .skill-node:hover,[data-theme=dark] #project-map-root .skill-node.selected {background:color-mix(in srgb,var(--map-accent) 22%,#192538);outline-color:var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .skill-node small {color:var(--muted);}
+[data-theme=dark] #project-map-root .skill-detail {border-top-color:var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .skill-status {background:var(--map-dark-board);color:var(--map-dark-accent);border:1px solid var(--map-dark-accent);}
+[data-theme=dark] #project-map-root .skill-children,[data-theme=dark] #project-map-root .skill-children>.skill-branch:before {border-color:color-mix(in srgb,var(--map-dark-accent) 55%,#101827);}
+
+/* Desktop only: absorb spare space before the navigation. */
+@media(min-width:851px){.header-inner > .primary-nav{margin-left:auto;} .header-inner > .theme-toggle{margin-left:0;}}
+
+/* High-contrast homepage feature symbols in dark mode only. */
+[data-theme=dark] .feature-card .feature-icon {background:#253650;color:#91b3e5;border:1px solid #41536e;font-weight:600;}
+[data-theme=dark] .feature-card .feature-icon.feature-red {background:#49383e;color:#ffa99e;border-color:#74515a;}
+[data-theme=dark] .feature-card .feature-icon.feature-gold {background:#484330;color:#f5cf55;border-color:#75663b;}
+/* Interactive research architecture */
+#research-areas .pillar-framework{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.pillar-building{min-width:0;display:flex;flex-direction:column;gap:0}
+.pillar-roof{background:#173561;color:#fff;clip-path:polygon(50% 0,100% 75%,100% 100%,0 100%,0 75%);padding:42px 12px 12px;text-align:center;font-weight:700;font-size:clamp(13px,1.4vw,18px);border-bottom:5px solid #d6b45d}
+.pillar-columns{display:grid;grid-template-columns:repeat(var(--pillar-count),minmax(0,1fr));gap:6px;padding:0 4px}
+.pillar-button{--accent:#164080;--tint:#e8edf5;appearance:none;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:12px 5px 16px;min-height:170px;border:1px solid var(--accent);border-top:7px solid var(--accent);border-bottom:7px solid var(--accent);background:var(--tint);color:#173561;overflow-wrap:anywhere}
+.pillar-button:nth-child(3n+2){--accent:#a77c24;--tint:#fcf5e4}.pillar-button:nth-child(3n+3){--accent:#54729b;--tint:#edf2f9}
+#research-areas .pillar-button .research-icon{width:29px;height:29px;margin:0;color:var(--accent);flex:none}
+.pillar-label{font-size:clamp(11px,1vw,14px);line-height:1.35;font-weight:650;text-align:center}
+.pillar-button[aria-pressed=true]{background:var(--accent);color:#fff}.pillar-button[aria-pressed=true] .research-icon{color:#fff!important}.pillar-button:focus-visible{outline:3px solid #d6b45d;outline-offset:2px}
+.pillar-base{background:#173561;color:#fff;border-top:5px solid #d6b45d;text-align:center;padding:13px 10px;font-size:14px;font-weight:600}
+.pillar-detail{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}.pillar-detail h3{margin:0 0 12px;font-size:24px;line-height:1.2}.pillar-detail p{color:#526176;line-height:1.65;font-size:15px}.pillar-detail .research-icon{color:#164080!important;margin-bottom:10px!important}
+[data-theme=dark] .pillar-roof,[data-theme=dark] .pillar-base{background:#293a53;color:#e8edf5}[data-theme=dark] .pillar-button{--accent:#779cd4;--tint:#192538;color:#e8edf5}[data-theme=dark] .pillar-button:nth-child(3n+2){--accent:#f3c75a}[data-theme=dark] .pillar-button:nth-child(3n+3){--accent:#a6bfe9}[data-theme=dark] .pillar-button[aria-pressed=true]{background:var(--accent);color:#101827}[data-theme=dark] #research-areas .pillar-button[aria-pressed=true] .research-icon{color:#101827!important}[data-theme=dark] .pillar-detail{background:#192538}[data-theme=dark] .pillar-detail p{color:var(--muted)}[data-theme=dark] .pillar-detail .research-icon{color:#779cd4!important}
+@media(max-width:1000px){#research-areas .pillar-framework{grid-template-columns:1fr}.pillar-label{font-size:13px}}
+@media(max-width:600px){.pillar-columns{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pillar-button{min-height:125px}.pillar-roof{padding-top:32px}}
+
+/* Compact, responsive section rhythm and research framework. */
+main > .section { padding-block: 48px; }
+main > .section .section-heading { margin-bottom: 26px; }
+main > .section-projects { padding-block: 36px 48px; }
+main > #research-areas { padding-block: 42px 32px; }
+main > .about-team-section { padding-top: 0; }
+#research-areas .pillar-framework { grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.pillar-columns { gap: 4px; }
+.pillar-button { overflow-wrap: normal; word-break: normal; padding: 10px 3px 12px; min-height: 155px; }
+.pillar-label { font-size: 12px; line-height: 1.4; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.pillar-detail { padding: 20px; }
+.pillar-detail p:last-child { margin-bottom: 0; }
+@media (max-width: 1100px) {
+  #research-areas .pillar-framework { grid-template-columns: 1fr; gap: 16px; }
+  .pillar-label { font-size: 12px; }
+}
+@media (max-width: 760px) {
+  .pillar-columns { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .pillar-button { min-height: 128px; }
+  main > .section { padding-block: 32px; }
+  main > .about-team-section { padding-top: 0; }
+}
+@media (max-width: 390px) {
+  .pillar-columns { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+#research-areas + .about-team-section .team-section-divider { margin-bottom: 26px; }
+.about-team-section .director-area { margin-bottom: 36px; }
+/* Keep the longest label intact even near the desktop breakpoint. */
+@media (min-width: 1101px) and (max-width: 1200px) {
+  #research-areas .pillar-framework { grid-template-columns: 1fr; }
+}
+
+/* Contact programme links */
+.contact-programmes { margin: 12px 0 16px; padding-left: 20px; line-height: 1.6; }
+.contact-programmes li + li { margin-top: 8px; }
+.contact-programmes a { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.contact-programme-note { margin-bottom: 16px; }
+[data-collection="contact"] { align-items: start; }
+[data-collection="contact"] .contact-enquiry-link { margin-top: 16px; }
+
+/* Contact page: compact hero and full-width, content-led cards. */
+.contact-page .page-hero { padding: 30px 0 34px; }
+.contact-page .page-hero h1 { font-size: clamp(34px,4vw,48px); margin: 0 0 10px; }
+.contact-page .page-lead { max-width: 1050px; font-size: 16px; line-height: 1.55; }
+.contact-page main > .section { padding-block: 26px 30px; }
+.contact-page main > .section .section-heading { margin-bottom: 18px; }
+.contact-page .section-heading h2 { font-size: clamp(28px,3vw,36px); }
+.contact-page [data-collection="contact"] { grid-template-columns: minmax(0, 38fr) minmax(0,62fr); gap: 20px; align-items: start; }
+.contact-page [data-collection="contact"] .content-card { min-height: 0; padding: 24px; border-radius: 10px; gap: 10px; }
+.contact-page [data-collection="contact"] .content-card h3 { margin: 0; line-height: 1.25; }
+.contact-page [data-collection="contact"] .content-card p { margin: 0; line-height: 1.55; }
+.contact-page [data-collection="contact"] .contact-programmes { margin: 0; padding-left: 20px; line-height: 1.5; }
+.contact-page [data-collection="contact"] .contact-programmes li + li { margin-top: 5px; }
+.contact-page [data-collection="contact"] .contact-enquiry-link { position: static; margin: 4px 0 0; padding: 0; font-size: 13px; line-height: 1.5; }
+@media(max-width: 760px) {
+ .contact-page [data-collection="contact"] { grid-template-columns: minmax(0,1fr); gap: 14px; }
+ .contact-page [data-collection="contact"] .content-card { padding: 20px; }
+ .contact-page .page-hero { padding: 26px 0; }
+}
+
+/* Desktop study card: intentional reading breaks, without changing spreadsheet content. */
+@media (min-width: 1050px) { .contact-page [data-collection="contact"] .study-break { display:block; } }
+@media (max-width: 1049px) { .contact-page [data-collection="contact"] .study-break { display:none; } }
+
+/* Research framework: aligned architecture and unified navy/gold palette. */
+#research-areas .pillar-framework { align-items: stretch; }
+.pillar-building { height: 100%; }
+.pillar-columns { flex: 1; padding-inline: 0; grid-auto-rows: 1fr; }
+.pillar-roof, .pillar-base { background: #173561; font-size: clamp(13px,1.4vw,18px); font-weight: 700; line-height: 1.35; }
+.pillar-base { padding: 14px 12px; }
+.pillar-button, .pillar-button:nth-child(3n+2), .pillar-button:nth-child(3n+3) { --accent: #31588d; --tint: #edf2f9; color: #173561; }
+.pillar-button { padding: 14px 4px; gap: 10px; }
+.pillar-button[aria-pressed=true] { background: #173561; color: #fff; border-color: #173561; }
+.pillar-button:not([aria-pressed=true]):hover { background: #dce7f6; }
+.pillar-detail { display: flex; flex-direction: column; justify-content: center; }
+[data-theme=dark] .pillar-roof, [data-theme=dark] .pillar-base { background: #293a53; color: #e8edf5; }
+[data-theme=dark] .pillar-button, [data-theme=dark] .pillar-button:nth-child(3n+2), [data-theme=dark] .pillar-button:nth-child(3n+3) { --accent: #91b3e5; --tint: #253650; color: #e8edf5; }
+[data-theme=dark] .pillar-button[aria-pressed=true] { background: #91b3e5; color: #101827; border-color: #91b3e5; }
+[data-theme=dark] .pillar-button:not([aria-pressed=true]):hover { background: #354b6b; }
+@media(max-width:1200px) { .pillar-building { height: auto; } }
+
+/* Reserve space for the longest principle at each viewport width. */
+#research-areas .pillar-detail { display:grid; grid-template-columns:minmax(0,1fr); align-items:center; }
+.pillar-detail-panel { grid-area:1 / 1; min-width:0; visibility:hidden; pointer-events:none; }
+.pillar-detail-panel.is-selected { visibility:visible; pointer-events:auto; }
+#research-areas .pillar-building { height:auto; }
+
+/* Match programme link hover to the site-wide red link accent. */
+.contact-programmes a:hover, .contact-programmes a:focus-visible { color: var(--nie-red); }
+
+/* Excel inline hyperlinks */
+a.excel-inline-link {font-weight:700;text-decoration:underline;color:#164477;overflow-wrap:anywhere;}
+[data-theme=dark] a.excel-inline-link {color:#a9d8e9;}
+a.excel-inline-link:hover,a.excel-inline-link:focus-visible,[data-theme=dark] a.excel-inline-link:hover,[data-theme=dark] a.excel-inline-link:focus-visible {color:#e52535;text-decoration:underline;}
+[data-theme=dark] a.excel-inline-link:hover,[data-theme=dark] a.excel-inline-link:focus-visible {color:#ff7777;}
+
+/* Match the homepage CTA hover motion and gold colour. */
+#project-map-root .skill-node {
+  transition: background-color .2s, box-shadow .2s, transform .2s;
+}
+#project-map-root .skill-node:hover,
+#project-map-root .skill-node:focus-visible,
+[data-theme=dark] #project-map-root .skill-node:hover,
+[data-theme=dark] #project-map-root .skill-node:focus-visible {
+  background:#f5cf55; color:#173561;
+  box-shadow:0 10px 30px rgba(20,55,69,.09);
+  transform:translateY(-2px);
+}
+#project-map-root .skill-node:hover .skill-stage,
+#project-map-root .skill-node:focus-visible .skill-stage,
+#project-map-root .skill-node:hover small,
+#project-map-root .skill-node:focus-visible small,
+[data-theme=dark] #project-map-root .skill-node:hover .skill-stage,
+[data-theme=dark] #project-map-root .skill-node:focus-visible .skill-stage,
+[data-theme=dark] #project-map-root .skill-node:hover small,
+[data-theme=dark] #project-map-root .skill-node:focus-visible small {
+  color:#173561;
+}
+@media(prefers-reduced-motion:reduce){
+  #project-map-root .skill-node{transition:none;}
+  #project-map-root .skill-node:hover,#project-map-root .skill-node:focus-visible{transform:none;}
+}
+#project-map-root .skill-detail h3:first-child {margin-top:0;}
+
+/* Project headings use the full panel width; empty status badges are hidden. */
+#project-map-root .map-title, #project-map-root .map-intro { max-width:none; width:100%; overflow-wrap:break-word; }
+#project-map-root .skill-status[hidden] { display:none !important; }
+
+/* Dark-mode portfolio and shared Excel formatting. Light mode is unchanged. */
+[data-theme=dark] #project-map-root .portfolio-tabs{background:#192635;border:1px solid #35445b}
+[data-theme=dark] #project-map-root .portfolio-tab{color:#aabbd0}
+[data-theme=dark] #project-map-root .portfolio-tab[aria-pressed=true]{background:#173561;color:#fff;border-color:#56749b}
+[data-theme=dark] #project-map-root .portfolio-tab:hover:not([aria-pressed=true]){background:#263d50;border-color:var(--map-dark-accent);color:#e6edf5}
+[data-theme=dark] #project-map-root .portfolio-card{background:#192635;border-color:#35445b;border-left-color:var(--map-dark-accent);color:#e6edf5}
+[data-theme=dark] #project-map-root .portfolio-card h3{color:#e6edf5}
+[data-theme=dark] #project-map-root .portfolio-content p{color:#aabbd0}
+[data-theme=dark] #project-map-root .output-filter{background:#192635;border-color:var(--map-dark-accent);color:#e6edf5}
+[data-theme=dark] #project-map-root .output-filter[aria-pressed=true]{background:var(--map-dark-accent);color:#111927}
+[data-theme=dark] #project-map-root .output-filter:hover:not([aria-pressed=true]){background:#263d50}
+[data-theme=dark] #project-map-root .output-strand-tag{background:color-mix(in srgb,var(--map-accent) 25%,#192635);color:var(--map-dark-accent)}
+[data-theme=dark] #project-map-root .output-publication-link{color:#f5cf55}
+[data-theme=dark] #project-map-root .output-publication-link:hover{color:#fff0ad;text-decoration:underline}
+[data-theme=dark] #project-map-root .portfolio-tab:focus-visible,[data-theme=dark] #project-map-root .output-filter:focus-visible{outline:2px solid #f5cf55;outline-offset:3px}
+[data-theme=dark] #project-map-root .skill-children,[data-theme=dark] #project-map-root .skill-children>.skill-branch:before{border-color:color-mix(in srgb,var(--map-dark-accent) 75%,#101827)}
+[data-theme=dark] red{color:#ff8585}
+[data-theme=dark] green{color:#79d9a2}
+[data-theme=dark] blue{color:#8dbbff}
+[data-theme=dark] grey,[data-theme=dark] gray{color:#aabbd0}
+[data-theme=dark] gold{color:#f5cf55}
+/* Gold hover surface needs dark text, including nested Excel colour tags. */
+[data-theme=dark] #project-map-root .skill-node:is(:hover,:focus-visible) red{color:#8b2020}
+[data-theme=dark] #project-map-root .skill-node:is(:hover,:focus-visible) green{color:#14532d}
+[data-theme=dark] #project-map-root .skill-node:is(:hover,:focus-visible) blue{color:#173561}
+[data-theme=dark] #project-map-root .skill-node:is(:hover,:focus-visible) :is(grey,gray,gold,stakeholder){color:#493b20}
+
+/* Compact, responsive spacing system shared by light and dark themes. */
+main > .section {padding-block:40px;}
+main > .section .section-heading {margin-bottom:24px;gap:24px;}
+main > .section-projects {padding-block:32px 40px;}
+main > .about-team-section {padding-top:0;}
+.feature-grid,.content-grid {gap:16px;}
+.feature-card,.content-card {padding:24px;}
+.feature-card .card-link,.content-card .card-link {left:24px;bottom:20px;}
+.publication-footer .card-link {position:static;inset:auto;}
+#research-areas .content-grid {gap:16px;}
+#research-areas .content-card {padding:20px;}
+#research-areas .content-card h3 {margin-bottom:8px;}
+#research-areas .pillar-framework {gap:16px;}
+.pillar-detail {padding:16px;}
+.about-team-section .director-area {margin-bottom:24px;}
+#research-areas + .about-team-section .team-section-divider {margin-bottom:24px;}
+.researcher-grid {gap:16px;margin:8px 0 20px;}
+.researcher-card {padding:24px 16px 20px;gap:8px;}
+.contact-page main > .section {padding-block:24px 32px;}
+.contact-page main > .section .section-heading {margin-bottom:16px;}
+.contact-page [data-collection="contact"] {gap:16px;}
+.contact-page [data-collection="contact"] .content-card {padding:20px;gap:8px;}
+.publication-toolbar {padding-bottom:12px;}
+.publication-year {margin-top:20px;}
+.publication-entry {padding-block:12px;}
+.publication-footer {gap:8px;}
+.site-footer {padding:40px 0 20px;}
+.footer-main {padding-bottom:32px;gap:32px;}
+.projects-layout {gap:24px;}
+.picker-title {margin-bottom:12px!important;}
+.project-list {gap:12px;}
+.project-list .content-card.project-colour-card {padding:16px;}
+.project-list .content-card h3 {margin-bottom:8px;}
+.project-list .content-card p {margin-bottom:8px;}
+.project-viewer .project-map-root {padding:24px;}
+#project-map-root .map-section {margin:20px 0 24px;padding:18px;}
+#project-map-root .map-section-head {margin-bottom:16px;padding-left:12px;}
+#project-map-root .skill-board {gap:16px;margin-top:16px;padding:12px;}
+#project-map-root .skill-tree {padding:12px 8px;}
+#project-map-root .skill-branch {margin-bottom:10px;}
+#project-map-root .skill-children {padding-top:10px;}
+#project-map-root .skill-children>.skill-branch:before {top:26px;}
+#project-map-root .skill-node {padding:12px 16px;gap:4px;}
+#project-map-root .skill-detail {padding:20px;}
+#project-map-root .portfolio-tabs {margin:20px 0 16px;padding:4px;gap:4px;}
+#project-map-root .portfolio-tab {padding:10px 8px;min-height:44px;}
+#project-map-root .portfolio-card {padding:14px;}
+#project-map-root .portfolio-output {margin:12px 0;}
+#project-map-root .portfolio-output h3 {margin:8px 0;}
+#project-map-root .portfolio-output p {margin:4px 0;}
+#project-map-root .output-filters {margin:12px 0;}
+#project-map-root .output-filter {min-height:40px;}
+#project-map-root .portfolio-output .output-publication-link {margin-top:8px;}
+@media(max-width:960px){
+ .projects-layout {gap:16px;}
+ .project-list {gap:8px;}
+ .project-list .content-card.project-colour-card {padding:12px;}
+ .project-list .content-card h3 {margin:0;}
+ .project-viewer .project-map-root {padding:16px;}
+ #project-map-root .skill-detail {padding:16px;}
+}
+@media(max-width:600px){
+ main > .section {padding-block:32px;}
+ main > .about-team-section {padding-top:0;}
+ main > .section .section-heading {gap:8px;margin-bottom:16px;}
+ .feature-card,.content-card {padding:20px;}
+ .feature-card .card-link,.content-card .card-link {left:20px;}
+ .publication-footer .card-link {inset:auto;}
+ #project-map-root .map-section {padding:12px;margin:16px 0 20px;}
+ #project-map-root .skill-board {padding:8px;gap:12px;}
+ #project-map-root .skill-tree {padding:8px 4px;}
+ #project-map-root .skill-node {padding:12px;}
+ #project-map-root .portfolio-tab {flex-basis:100px;}
+ .footer-main {gap:24px;}
+}
+
+/* Shared alternative enquiry method */
+.contact-page .contact-enquiry-note { margin: 20px 0 0; padding-top: 12px; border-top: 1px solid #d9dfe5; font-size: 14px; line-height: 1.55; color: #586571; overflow-wrap: anywhere; }
+[data-theme=dark] .contact-page .contact-enquiry-note { color: #aabbd0; border-color: #36545f; }
+
+/* Consistent reading measure and enquiry typography across pages.
+   Full-width prose is capped; grid cards retain their own available width. */
+:root { --reading-width: 1000px; --reading-line-height: 1.6; }
+.page-hero .page-lead, .contact-page .page-hero .page-lead,
+#research-areas .page-lead, .researcher-invitation,
+.contact-page .contact-enquiry-note {
+  width: 85%; max-width: var(--reading-width); box-sizing: border-box;
+  line-height: var(--reading-line-height);
+}
+.researcher-invitation { padding: 4px 0 4px 24px; }
+.researcher-invitation h3 { line-height: 1.3; margin-bottom: 12px; }
+.researcher-invitation p { line-height: var(--reading-line-height); margin: 0 0 12px; }
+.researcher-invitation p br + br { display: block; content: ""; margin-top: 8px; }
+.contact-page [data-collection="contact"] .content-card p,
+.contact-page [data-collection="contact"] .contact-programmes,
+.pillar-detail p { line-height: var(--reading-line-height); }
+a.excel-inline-link[href^="mailto:"] { font-weight: 400; text-decoration: underline; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .page-hero .page-lead, .contact-page .page-hero .page-lead,
+  #research-areas .page-lead, .researcher-invitation,
+  .contact-page .contact-enquiry-note { width: 100%; }
+  .researcher-invitation { padding-left: 16px; }
+}

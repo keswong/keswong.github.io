@@ -1,0 +1,1 @@
+Edit the Contact worksheet in AI4CoDev_Team_Content_Template.xlsx. For each card, Link Label controls the clickable wording and Link controls the destination. The initial links are email links; replace them with your Google Forms URLs when ready. Save and close Excel, then run Update_Website.bat.

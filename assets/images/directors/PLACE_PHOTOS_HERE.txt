@@ -1,0 +1,1 @@
+Place your own .jpg, .png or .webp images here. Use paths relative to webpage/, e.g. assets/images/researchers/alex-tan.jpg. Do not enter a Windows C:\\ path.\n

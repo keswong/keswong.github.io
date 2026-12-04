@@ -1,31 +1,155 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI for Competency Development Lab (AI4CD).">
-  <title>About | AI for Competency Development Lab</title>
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="AI4CoDev Team (AI4CD)." name="description"/>
+<title>About | AI4CoDev Team</title>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="assets/css/motion.css" rel="stylesheet"/>
+<link href="assets/css/refine.css" rel="stylesheet"/>
+<script defer="" src="assets/js/main.js"></script>
+<script defer="" src="assets/js/site-data.js"></script>
+<script defer src="assets/js/rich-text.js"></script><script defer="" src="assets/js/sheets-content.js"></script>
+<script defer="" src="assets/vendor/gsap.min.js"></script>
+<script defer="" src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer="" src="assets/vendor/SplitText.min.js"></script>
+<script defer="" src="assets/vendor/lenis.min.js"></script>
+<script defer="" src="assets/js/motion.js"></script>
+<link rel="stylesheet" href="assets/css/theme.css"/>
+<script src="assets/js/theme.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="AI for Competency Development Lab (AI4CD) home"><span class="brand-mark">AI4CD LAB</span><span class="brand-name"><strong>AI for Competency<br>Development Lab</strong><small>National Institute of Education, Singapore</small></span></a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
-    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="people.html" >People</a><a href="research.html" >Research</a><a href="projects.html" >Projects</a><a href="publications.html" >Publications</a><a href="news.html" >News &amp; Events</a><a class="nav-contact" href="contact.html" >Contact</a>
-    </nav>
-  </div></header>
-
-  <main id="main">
-    <section class="page-hero"><div class="container"><p class="eyebrow">AI FOR COMPETENCY DEVELOPMENT LAB (AI4CD LAB)</p><h1>About the Lab</h1><p class="page-lead">We explore how artificial intelligence can support the development of competencies for learning, teaching and life in an evolving world.</p></div></section>
-    <section class="section"><div class="container">
-      <div class="section-heading"><div><p class="eyebrow">EXPLORE</p><h2>Our approach</h2></div></div>
-      <div class="content-grid"><article class="content-card"><span class="card-number">01</span><h3>Human-centred by design</h3><p>We place learners, educators and communities at the centre of AI research and design.</p></article>\n<article class="content-card"><span class="card-number">02</span><h3>Grounded in evidence</h3><p>We draw on educational research and evaluate ideas through systematic inquiry.</p></article>\n<article class="content-card"><span class="card-number">03</span><h3>Connected to practice</h3><p>We work towards insights and resources that can inform real educational settings.</p></article>\n</div>
-      <div class="editor-note"><strong>Website setup note</strong><p>Replace this introductory text with the Lab’s approved mission, origin story and institutional description. Confirm the wording of the NIE affiliation before publishing.</p></div>
-    </div></section>
-  </main>
-  <footer class="site-footer"><div class="container footer-main"><div><a class="brand brand-footer" href="index.html"><span class="brand-mark">AI4CD LAB</span><span class="brand-name"><strong>AI for Competency<br>Development Lab</strong><small>National Institute of Education, Singapore</small></span></a><p class="footer-note">Researching to designing and using AI for competency development in education.</p></div><div class="footer-links"><div><strong>Explore</strong><a href="about.html">About</a><a href="research.html">Research</a><a href="projects.html">Projects</a></div><div><strong>Connect</strong><a href="people.html">People</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a></div></div></div><div class="container footer-bottom"><span>© <span data-year></span> AI for Competency Development Lab</span><span>Based at the National Institute of Education, Singapore</span></div></footer>
+<a class="skip-link" data-text-id="about_002" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a aria-label="AI4CoDev Team home" class="brand" href="index.html"><span class="brand-mark"><span data-text-id="about_003">AI4CoDev</span><span data-text-id="about_004">Team</span></span><span class="brand-name"><strong data-text-id="about_005">AI for Competency Development Team</strong></span></a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="nav-toggle"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a data-text-id="about_007" href="index.html">Home</a><a aria-current="page" data-text-id="about_008" href="about.html">About</a><a data-people-link="" hidden="" data-text-id="about_009" href="people.html">People</a><a data-text-id="about_011" href="projects.html">Projects</a><a data-text-id="about_012" href="publications.html">Publications</a><a data-news-link="" data-text-id="about_013" hidden="" href="news.html">News &amp; Events</a><a class="nav-contact" data-text-id="about_014" href="contact.html">Contact</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.2A8.8 8.8 0 0 1 8.8 3.5 9 9 0 1 0 20.5 15.2Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="container"><h1 data-key="page_title">About the Team</h1><p class="page-lead" data-key="page_lead">We explore how artificial intelligence can support the development of competencies for learning, teaching and life in an evolving world.</p></div></section>
+<section class="section" id="research-areas"><div class="container">
+<div class="section-heading"><div><h2 data-text-id="about_research_title">Research Pillars</h2><p class="page-lead" data-text-id="about_research_lead">Six interconnected pillars underpin our research on the design, application and evaluation of AI-enabled systems for human competency development.</p></div></div>
+<div class="content-grid" data-collection="research"><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 13h4" />
+  <path d="M12 18h6a2 2 0 012 2v1" />
+  <path d="M12 8h8" />
+  <path d="M12 9a4.17 4.17 0 01-3 4" />
+  <path d="M16 8V5a2 2 0 012-2" />
+  <path d="M6 18a4 4 0 01-2-7.465" />
+  <path d="M6.004 5.125a4 4 0 00-2.526 5.77" />
+  <path d="M6.294 6.294A3 3 0 1112 5v13a4 4 0 11-7.967-.518" />
+  <circle cx="16" cy="13" r="0.5" fill="currentColor" />
+  <circle cx="18" cy="3" r="0.5" fill="currentColor" />
+  <circle cx="20" cy="21" r="0.5" fill="currentColor" />
+  <circle cx="20" cy="8" r="0.5" fill="currentColor" />
+</svg>
+</span><h3>AI in Education</h3><p>Research on the application of AI to develop educational solutions that can be implemented ethically and responsibly .</p></article><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" />
+</svg>
+</span><h3>Human–AI Complementarity</h3><p>Research on human–AI collaboration to enhance human capabilities and improve AI system performance through complementary contributions.</p></article><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" />
+  <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
+  <path d="M5 21h14" />
+</svg>
+</span><h3>Beyond Content, Towards Competence</h3><p>Research on the design of AI-enabled systems that extend beyond curriculum content mastery to support the development of thinking dispositions and competencies essential for human flourishing across learning, working, and everyday contexts.</p></article><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path d="m9 14 2 2 4-4" />
+</svg>
+</span><h3>Evidence-Informed Competency Assessment</h3><p>Research on developing observation and measurement tools to capture the knowledge, skills, attitudes, and dispositions that underpin competencies essential for human flourishing across learning and working contexts.</p></article><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 3h20" />
+  <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+  <path d="m7 21 5-5 5 5" />
+</svg>
+</span><h3>Developing Teacher Professional Competence</h3><p>Research on enhancing teachers’ professional competencies while preserving their critical role in education through the critical and effective use of AI.</p></article><article class="content-card"><span class="research-icon" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg>
+</span><h3>Process-Informed, Outcome-Oriented</h3><p>Research on the impact of AI-enabled systems that goes beyond learning outcomes to examine the underlying learning processes, providing insights into how these systems contribute to competence development.</p></article></div>
+</div></section>
+<section aria-label="Team and opportunities" class="section about-team-section"><div class="container">
+<div class="team-section-divider"></div>
+<div class="team-heading-row"><h2 data-team="director-heading">Team Lead</h2><span aria-hidden="true" class="team-heading-rule"></span></div>
+<div class="director-area" id="about-director">
+<button aria-controls="director-dialog" aria-haspopup="dialog" class="director-profile" id="director-profile-button" type="button">
+<span class="director-photo-wrap"><span aria-hidden="true" class="director-photo-placeholder"><svg fill="none" height="70" viewbox="0 0 80 80" width="70"><circle cx="40" cy="28" r="15" stroke="currentColor" stroke-width="2"></circle><path d="M11 73c0-17 13-29 29-29s29 12 29 29" stroke="currentColor" stroke-width="2"></path></svg></span><img alt="" hidden="" id="director-photo"/></span>
+<span class="director-caption"><strong id="director-name">Team Lead name</strong><span id="director-role">Team Lead</span><span class="director-profile-hint">View profile <span aria-hidden="true">↗</span></span></span>
+</button></div>
+<div id="researcher-area">
+<div class="team-heading-row"><h2 data-team="researchers-heading">Researchers</h2><span aria-hidden="true" class="team-heading-rule"></span></div>
+<div class="researcher-invitation" id="researcher-invitation"><h3 id="researcher-invitation-title">Interested in joining the team?</h3><p id="researcher-invitation-text">We welcome enquiries from researchers and students interested in AI for competency development. If your interests align with our work, please get in touch with a brief introduction, your research interests and how you hope to contribute.</p><a class="researcher-enquire-link" href="mailto:kester.wong@nie.edu.sg" id="researcher-enquire-link">Enquire about opportunities <span aria-hidden="true">↗</span></a></div><div class="researcher-grid" hidden="" id="researcher-grid"></div>
+</div></div>
+<dialog aria-labelledby="director-dialog-name" class="director-dialog" id="director-dialog"><div class="director-dialog-inner"><button aria-label="Close profile" class="director-dialog-close" id="director-dialog-close" type="button">×</button><div class="director-dialog-header"><div class="director-dialog-photo" id="director-dialog-photo"></div><div><span class="director-dialog-eyebrow">TEAM PROFILE</span><h2 id="director-dialog-name">Team Lead name</h2><p id="director-dialog-role">Team Lead</p></div></div><p id="director-dialog-bio"></p><div id="director-interests-area"><h3>Research interests</h3><p id="director-dialog-interests"></p></div><div class="director-dialog-links"><span class="profile-plain-email" hidden="" id="director-dialog-email"></span><a hidden="" id="director-dialog-link" rel="noopener noreferrer" target="_blank">Full profile <span aria-hidden="true">↗</span></a><a hidden="" href="#" id="director-dialog-scholar" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a></div></div></dialog><dialog aria-labelledby="researcher-dialog-name" class="director-dialog researcher-dialog" id="researcher-dialog"><div class="director-dialog-inner"><button aria-label="Close researcher profile" class="director-dialog-close" id="researcher-dialog-close" type="button">×</button><div class="director-dialog-header"><div class="director-dialog-photo" id="researcher-dialog-photo"></div><div><span class="director-dialog-eyebrow">RESEARCHER PROFILE</span><h2 id="researcher-dialog-name"></h2><p id="researcher-dialog-role"></p></div></div><p id="researcher-dialog-bio"></p><div id="researcher-interests-area"><h3>Research focus</h3><p id="researcher-dialog-focus"></p></div><div class="director-dialog-links"><span class="profile-plain-email" hidden="" id="researcher-dialog-email"></span><a hidden="" id="researcher-dialog-link" rel="noopener noreferrer" target="_blank">Full profile ↗</a><a hidden="" href="#" id="researcher-dialog-scholar" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a></div></div></dialog></section></main>
+<footer class="site-footer"><div class="container footer-bottom footer-minimal footer-enquiries"><span class="footer-copyright">© <span data-year="">2026</span> AI4CoDev Team · AI for Competency Development Team.</span><span class="footer-contact">For enquiries: <a href="mailto:kester.wong@nie.edu.sg">kester.wong@nie.edu.sg</a></span></div></footer>
 </body>
 </html>
