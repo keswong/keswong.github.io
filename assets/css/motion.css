@@ -25,7 +25,20 @@ html.lenis, html.lenis body { height: auto; }
   background: var(--nie-red); transform: scaleX(0); transform-origin: 0 50%;
   transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
-.primary-nav a:hover::before { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) {
+  .primary-nav a:hover::before { transform: scaleX(1); }
+}
+@media (hover: none), (pointer: coarse) {
+  .primary-nav a:not(.nav-contact):hover { color: inherit; }
+  .primary-nav a::before { display: none; }
+}
+/* Keep full-width tap targets, but size the active underline to the label. */
+@media (max-width: 850px) {
+  .primary-nav a:not(.nav-contact)[aria-current=page]::after {
+    display: none;
+  }
+  .primary-nav a::before { display: none; }
+}
 .primary-nav a[aria-current=page]::before { display: none; }
 
 /* ---- Animated "aurora" behind heroes (pure CSS) ---- */
@@ -77,3 +90,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid #f3c75a; outline-offs
 
 /* Contact retains its coloured box and shares the navigation underline. */
 .primary-nav .nav-contact::before, .primary-nav .nav-contact[aria-current=page]::after { left: 15px; right: 15px; }
+
+@media (max-width: 850px) {
+  .primary-nav a:not(.nav-contact)[aria-current=page] {
+    text-decoration: underline; text-decoration-color: var(--nie-red);
+    text-decoration-thickness: 2px; text-underline-offset: 7px;
+    text-decoration-skip-ink: none;
+  }
+}
