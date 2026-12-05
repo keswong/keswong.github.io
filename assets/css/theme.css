@@ -325,3 +325,10 @@ a.excel-inline-link[href^="mailto:"] { font-weight: 400; text-decoration: underl
   .contact-page .contact-enquiry-note { width: 100%; }
   .researcher-invitation { padding-left: 16px; }
 }
+
+/* Compact research pillars: content determines height, not the detail panel. */
+#research-areas .pillar-framework { align-items: start; }
+#research-areas .pillar-building { height: auto; }
+#research-areas .pillar-columns { flex: 0 0 auto; align-items: stretch; }
+#research-areas .pillar-button { justify-content: flex-start; min-height: 0; padding: 12px 4px 10px; gap: 8px; }
+#research-areas .pillar-label { margin: 0; }
