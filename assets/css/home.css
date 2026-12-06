@@ -129,3 +129,13 @@
   .page-home .hero-grid { row-gap: 32px; }
   .page-home .triangle-art.stakeholder-art { margin-block: 0; }
 }
+
+/* Mobile spacing: retain the CTA clearance; remove excess space below the SVG. */
+@media (max-width: 850px) {
+  .page-home .hero-grid { padding-bottom: 20px; }
+  .page-home .hero-bottom .container { gap: 8px; }
+  .page-home .home-band { padding-block: 32px; }
+  .page-home .band-grid { gap: 24px; }
+  .page-home .band-cta { margin-top: 24px; }
+  .page-home .home-band .feature-card { min-height: 0; }
+}
