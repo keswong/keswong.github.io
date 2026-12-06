@@ -325,26 +325,3 @@ a.excel-inline-link[href^="mailto:"] { font-weight: 400; text-decoration: underl
   .contact-page .contact-enquiry-note { width: 100%; }
   .researcher-invitation { padding-left: 16px; }
 }
-
-/* Compact research pillars: content determines height, not the detail panel. */
-#research-areas .pillar-framework { align-items: start; }
-#research-areas .pillar-building { height: auto; }
-#research-areas .pillar-columns { flex: 0 0 auto; align-items: stretch; }
-#research-areas .pillar-button { justify-content: flex-start; min-height: 0; padding: 12px 4px 10px; gap: 8px; }
-#research-areas .pillar-label { margin: 0; }
-
-/* Align framework edges while keeping pillar content compact. */
-#research-areas .pillar-detail { padding: 16px; }
-#research-areas .pillar-detail-panel h3 { margin-bottom: 8px; }
-#research-areas .pillar-detail-panel p { margin: 0; line-height: 1.5; }
-#research-areas .pillar-detail-panel .research-icon { width: 32px; height: 32px; margin-bottom: 8px !important; }
-main > #research-areas { padding-bottom: 28px; }
-@media (min-width: 1001px) {
-  #research-areas .pillar-framework { align-items: stretch; }
-  #research-areas .pillar-building { height: 100%; }
-  #research-areas .pillar-columns { flex: 1 0 auto; }
-}
-@media (max-width: 1000px) {
-  #research-areas .pillar-framework { align-items: start; }
-  main > #research-areas { padding-bottom: 24px; }
-}

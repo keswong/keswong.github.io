@@ -129,9 +129,3 @@ body { font-family: var(--sans); font-size: 16px; line-height: 1.65; -webkit-fon
   .brand-mark, .brand-footer .brand-mark { width: 72px; min-width: 72px; flex-basis: 72px; height: 48px; min-height: 48px; font-size: 11px; }
   .site-header .brand-name strong { font-size: 13px; }
 }
-
-/* Compact mobile page introductions; shared section spacing is already
-   controlled by theme.css. Contact retains its own compact overrides. */
-@media (max-width: 760px) {
-  .page-hero { padding-block: 28px 32px; }
-}
